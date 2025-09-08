@@ -1,0 +1,15 @@
+my_dict = {'a': 1, 'b': 2, 'c': 3}
+first_key = next(iter(my_dict))
+print(first_key)  # Output: 'a'
+
+first_key = list(my_dict.keys())[0]
+print(first_key)  # Output: 'a'
+
+for key in my_dict:
+    first_key = key
+    break
+print(first_key)  # Output: 'a'
+
+
+first_key, first_value = my_dict.popitem(last=False)
+print(first_key)  # Output: 'a'

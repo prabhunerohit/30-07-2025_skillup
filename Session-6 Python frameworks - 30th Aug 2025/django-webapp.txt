@@ -1,0 +1,49 @@
+Windows
+-----------
+mkdir first-django-project  & cd first-django-project
+py -m venv firstenv
+firstenv\Scripts\activate
+pip install django
+django-admin --version
+django-admin startproject test_project
+cd test_project
+py manage.py runserver
+
+Linux
+-----
+mkdir first-django-project
+cd first-django-project
+# If you get error python3.12-venv does not exist then run
+	apt update
+	apt install python3.12-venv
+python3 -m venv firstenv
+sh firstenv/bin/activate
+# If you get error pip not found then run below command
+	apt install python3-pip
+apt install python3-django
+django-admin --version
+django-admin startproject test_project
+cd test_project
+python3 manage.py runserver 0.0.0.0:8000
+
+--------------------------------------
+
+# upload to GitHub repo -> skillup-first-django-app
+
+git init
+git add .
+git commit -m "Initial check-in"
+# create GitHub repo skillup-first-django-app
+git remote add origin <remote origin URL># 
+git push origin master
+-----------------------------------------
+
+# clone repo and test 
+git clone <GitHub repo>
+py manage.py runserver
+
+=====================================================================
+# commands to set author details
+
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
